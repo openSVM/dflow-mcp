@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/opensvm-dflow-mcp-badge.png)](https://mseep.ai/app/opensvm-dflow-mcp)
+
 # DFlow MCP Server
 
 [![smithery badge](https://smithery.ai/badge/@openSVM/dflow-mcp)](https://smithery.ai/server/@openSVM/dflow-mcp)
